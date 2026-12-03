@@ -52,8 +52,11 @@ import {
 } from "./antigravity-session.ts";
 
 export const STATIC_ANTIGRAVITY_MODELS: ModelCatalog = {
-  default: "gemini-3.8-flash-high",
+  // Personal Google sign-in rejects Gemini 3.8 Flash. Hydrogen Low is the
+  // offline default so a new session does not ask for flash-high.
+  default: "gemini-4-hydrogen-low",
   options: [
+    { id: "gemini-4-hydrogen-low", label: "Gemini 4 Hydrogen (Low)" },
     { id: "gemini-3.8-flash-high", label: "Gemini 3.8 Flash (High)" },
     { id: "gemini-3.8-flash-medium", label: "Gemini 3.8 Flash (Medium)" },
     { id: "gemini-3.8-flash-low", label: "Gemini 3.8 Flash (Low)" },
