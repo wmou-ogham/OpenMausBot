@@ -1,0 +1,6 @@
+[Unit]
+Description=OpenMausBot Gmail inbox watch
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/moriss/assistant/OpenMausBot/scripts/gmail_inbox_watch.py
