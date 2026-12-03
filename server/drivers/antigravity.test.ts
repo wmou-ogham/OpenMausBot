@@ -71,10 +71,11 @@ afterEach(async () => {
 });
 
 describe("official Antigravity catalog", () => {
-  it("uses current Gemini 3.8 variants as the offline fallback", () => {
+  it("uses Gemini 4 Hydrogen Low as the offline fallback", () => {
     expect(STATIC_ANTIGRAVITY_MODELS).toEqual({
-      default: "gemini-3.8-flash-high",
+      default: "gemini-4-hydrogen-low",
       options: [
+        { id: "gemini-4-hydrogen-low", label: "Gemini 4 Hydrogen (Low)" },
         { id: "gemini-3.8-flash-high", label: "Gemini 3.8 Flash (High)" },
         { id: "gemini-3.8-flash-medium", label: "Gemini 3.8 Flash (Medium)" },
         { id: "gemini-3.8-flash-low", label: "Gemini 3.8 Flash (Low)" },
